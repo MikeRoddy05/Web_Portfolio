@@ -11,7 +11,7 @@
       "Built fully responsive styling across desktop and mobile",
       "Hosted on AWS S3 with CloudFront"
     ],
-    "image": "/src/data/project/port.png",
+    "image": "/images/port.png",
     "link": "https://github.com/MikeRoddy05/Web_Portfolio.git"
   },
   {
@@ -26,7 +26,7 @@
       "Configured nginx site templates for production deployment",
       "Set up STATIC_ROOT for collecting static assets via Django's collectstatic"
     ],
-    "image": "/src/data/project/budget.png",
+    "image": "/images/budget.png",
     "link": "https://github.com/mroddy05/budgettracker.git"
   },
   {
@@ -41,7 +41,7 @@
       "Implemented iterative 7-day forecasting by feeding predictions back into the input sequence",
       "Visualized predicted vs. actual closing prices with matplotlib"
     ],
-    "image": "/src/data/project/stock.png",
+    "image": "/images/stock.png",
     "link": "https://github.com/MikeRoddy05/Stock_Prediction.git"
   },
   {
@@ -69,7 +69,7 @@
       "Prepared an nginx configuration for production deployment",
       "Documented payment integration planning and architecture"
     ],
-    "image": "/src/data/project/peer.png",
+    "image": "/images/peer.png",
     "link": "https://github.com/fonseca04Lenin/peer-service-marketplace.git"
   }
 ]
