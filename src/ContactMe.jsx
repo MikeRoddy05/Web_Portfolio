@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import './css/contact-me.css';
 
 function ContactMe({ isOpen, onClose }) {
@@ -9,6 +9,18 @@ function ContactMe({ isOpen, onClose }) {
     message: ''
   });
   const [status, setStatus] = useState('');
+
+  // Lock background scroll while the modal is open
+  useEffect(() => {
+    if (isOpen) {
+      const originalOverflow = document.body.style.overflow;
+      document.body.style.overflow = 'hidden';
+
+      return () => {
+        document.body.style.overflow = originalOverflow;
+      };
+    }
+  }, [isOpen]);
 
   if (!isOpen) return null;
 
