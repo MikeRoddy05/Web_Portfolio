@@ -43,6 +43,18 @@ function MyProjects() {
                         onClick={(e) => e.stopPropagation()}>
 
                         <div className="modal-columns">
+
+                            {selectedProject.image && (
+                                <div className="modal-image-frame">
+                                    <div className="modal-image-wrap">
+                                        <img
+                                            src={selectedProject.image}
+                                            alt={selectedProject.title}
+                                        />
+                                    </div>
+                                </div>
+                            )}
+
                             <div className='modal-left'>
                                 <h2>{selectedProject.title}</h2>
                                 <ul className='project-details'>
@@ -50,13 +62,6 @@ function MyProjects() {
                                         <li key={detail}>{detail}</li>
                                     ))}
                                 </ul>
-                            </div>
-
-                            <div className="modal-right">
-                                <img
-                                    src={selectedProject.image}
-                                    alt={selectedProject.title}
-                                />
                             </div>
                         </div>
 

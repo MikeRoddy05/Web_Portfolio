@@ -91,11 +91,11 @@
 .modal-content {
     background: #2a2a2a;
 
-    width: 700px;
+    width: 750px;
     height: auto;
     min-height: 300px;
     max-width: 90vw;
-    max-height: 85vh;
+    max-height: 90vh;
 
     padding: 30px;
 
@@ -117,47 +117,65 @@
 
 @media (max-width: 640px) {
     .modal-content {
-        max-height: 80vh;
+        max-height: 85vh;
         padding: 20px;
     }
 }
 
 .modal-columns {
     display: flex;
-    gap: 25px;
-    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
     width: 100%;
     margin-top: 30px;
     margin-bottom: auto;
 }
 
-@media (max-width: 640px) {
-    .modal-columns {
-        flex-direction: column;
-        align-items: center;
-    }
+.modal-image-frame {
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #3a3a3a;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+    background: #1a1a1a;
+}
+
+.browser-chrome {
+    display: flex;
+    gap: 6px;
+    padding: 8px 12px;
+    background: #1f1f1f;
+    border-bottom: 1px solid #3a3a3a;
+}
+
+.browser-chrome .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+.browser-chrome .dot.red { background: #ff5f56; }
+.browser-chrome .dot.yellow { background: #ffbd2e; }
+.browser-chrome .dot.green { background: #27c93f; }
+
+.modal-image-wrap {
+    width: 100%;
+    max-height: 45vh;
+    overflow-y: auto;
+    background: #1a1a1a;
+}
+
+.modal-image-wrap img {
+    width: 100%;
+    height: auto;
+    display: block;
 }
 
 .modal-left {
     flex: 1;
     display: flex;
     flex-direction: column;
-    align-items: center;   /* centers horizontally */
-    text-align: center;    /* centers text */
-}
-
-.modal-right {
-    flex: 1;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.modal-right img {
-    max-width: 100%;
-    max-height: 300px;
-    border-radius: 10px;
-    object-fit: cover;
+    align-items: flex-start;
+    text-align: left;
 }
 
 .project-details {
