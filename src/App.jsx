@@ -38,7 +38,7 @@ function App() {
         <div className='nav-divider'></div>
 
         <div className='top-bar-actions'>
-          <a href="/resume.pdf" download="Michael_Roddy_Resume.pdf" className='link'>My Resume</a>
+          <a href="/Michael_Roddy_Resume.pdf" download="Michael_Roddy_Resume.pdf" className='link'>My Resume</a>
           <a href='#contact' onClick={(e) => {
             e.preventDefault();
             setIsContactOpen(true);
