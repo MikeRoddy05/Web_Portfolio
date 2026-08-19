@@ -9,9 +9,9 @@
       "Added a one-click resume download for recruiters",
       "Implemented a secure contact flow using formsubmit.co, enabling direct inbound recruiter contact",
       "Built fully responsive styling across desktop and mobile",
-      "Hosted on GitHub"
+      "Hosted on AWS S3 with CloudFront"
     ],
-    "image": null,
+    "image": "/src/data/project/port.png",
     "link": "https://github.com/MikeRoddy05/Web_Portfolio.git"
   },
   {

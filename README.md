@@ -1,16 +1,32 @@
-# React + Vite
+# Web_Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, responsive personal web portfolio built with HTML, CSS and JavaScript to showcase projects, skills, and contact information.
 
-Currently, two official plugins are available:
+Live:
+- Deployed at :https://www.michael-roddy.com
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+## About
+This repository contains a static web portfolio intended to highlight projects, skills, and contact details. The layout is responsive and focuses on simplicity and accessibility.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
+- Responsive layout for desktop, tablet, and mobile
+- Projects section with links and short descriptions
+- Skills / technologies list
+- Contact section with a contact form or mailto link
+- Smooth scroll and small JavaScript enhancements for interactivity
+- Lightweight and fast (no framework required)
 
-## Expanding the ESLint configuration
+## Built with
+- JavaScript (frontend interactivity)
+- CSS (layout and styling)
+- HTML (structure and content)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+(Repository language breakdown: ~50% JavaScript, ~48% CSS, ~2% HTML)
+
+## Getting started
+
+Clone the repo
+```bash
+git clone https://github.com/MikeRoddy05/Web_Portfolio.git
+cd Web_Portfolio
