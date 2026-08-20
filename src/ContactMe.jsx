@@ -52,7 +52,7 @@ function ContactMe({ isOpen, onClose }) {
         throw new Error('Submission failed');
       }
 
-      setStatus('Thanks you! Your message has been sent successfully.');
+      setStatus('Thank you! Your message has been sent successfully.');
       setFormData({
         name: '',
         email: '',
