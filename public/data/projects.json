@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Portfolio Website",
+    "description": "A personal portfolio site built with React (Vite) featuring interactive project displays and direct recruiter contact.",
+    "details": "Built a componentized architecture using React (Vite) with reusable UI components\n\nImplemented interactive project cards and a modal viewer for detailed project views\n\nRendered work experience dynamically from JSON-driven content\n\nAdded a one-click resume download for recruiters\nImplemented a secure contact flow using formsubmit.co, enabling direct inbound recruiter contact\n\nBuilt fully responsive styling across desktop and mobile\n\nHosted on AWS S3 with CloudFront",
+    "image": "/data/assets/projects/9b76ea09529522e24621-adaa695f-2c24-49bd-8570-b7a15c7db297.png",
+    "link": "https://github.com/MikeRoddy05/Web_Portfolio.git"
+  },
+  {
+    "title": "Budget Tracker",
+    "description": "A Django-based personal finance app for tracking income and expenses.",
+    "details": "Built with Django 5.2, organized into modular apps for budget, income, and expenses\n\nModeled recurring and one-time income/expenses using the Django ORM\n\nBuilt form-driven CRUD views for adding, editing, and deleting entries\n\nUsed SQLite for local development and persistence\n\nPrepared production deployment artifacts, including Gunicorn + systemd service units\n\nConfigured nginx site templates for production deployment\n\nSet up STATIC_ROOT for collecting static assets via Django's collectstatic",
+    "image": "/data/assets/projects/8ccbda6d943b77d9e2c0-ab593b2e-a3bd-4916-8e98-6d4083935f3e.png",
+    "link": "https://github.com/mroddy05/budgettracker.git"
+  },
+  {
+    "title": "Stock Prediction",
+    "description": "A Python tool that uses a recurrent neural network to forecast stock prices.",
+    "details": "Built a stacked-LSTM recurrent neural network (2 layers, 100 units each) using Keras/TensorFlow\n\nDownloaded historical equity price data using yfinance\n\nEngineered features including moving averages and percent returns\n\nNormalized 60-day rolling input sequences using scikit-learn's MinMaxScaler\n\nTrained with the Adam optimizer and mean-squared-error loss, using early stopping to reduce overfitting\n\nImplemented iterative 7-day forecasting by feeding predictions back into the input sequence\n\nVisualized predicted vs. actual closing prices with matplotlib",
+    "image": "/data/assets/projects/51cf42cb4b629e4596c9-a3e46f80-a65b-48a9-9920-7ab126e9aa2e.png",
+    "link": "https://github.com/MikeRoddy05/Stock_Prediction.git"
+  },
+  {
+    "title": "Resonode",
+    "description": "An interactive music application that generates beats from on-screen clicks, built in Python.",
+    "details": "Built in Python with a real-time interactive interface\n\nGenerates beats based on the screen location of user clicks\n\nSupports looping at a user-selected time interval\n\nIncludes multiple sound presets that can be mixed and matched\n\nDisplays visual effects synced to the beat as it loops",
+    "image": null,
+    "link": null
+  },
+  {
+    "title": "Peer Service Marketplace",
+    "description": "A full-stack peer-to-peer marketplace for booking local gig services.",
+    "details": "Built as a team project with a React (Vite) frontend and a Django REST Framework backend\n\nEnabled users to list, book, and pay for local services (tutoring, handyman, tech help, etc.)\n\nImplemented in-app messaging between users\n\nAdded a review and ratings system for completed services\n\nModularized the backend into REST API apps: bookings, messaging, payments, reviews, services, and users\n\nUsed SQLite for local development\n\nPrepared an nginx configuration for production deployment\n\nDocumented payment integration planning and architecture",
+    "image": "/data/assets/projects/696f362ecfea4274551d-bd8fbf4e-aaf0-49aa-8b8b-a6b618916fba.png",
+    "link": "https://github.com/fonseca04Lenin/peer-service-marketplace.git"
+  }
+]

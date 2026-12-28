@@ -1,0 +1,25 @@
+{
+  "projects": {
+    "endpointId": "",
+    "outputKey": "data/projects.json",
+    "fields": {
+      "title": "Project Name",
+      "description": "Description",
+      "details": "Highlights",
+      "image": "Image",
+      "link": "Repository"
+    }
+  },
+  "work": {
+    "endpointId": "",
+    "outputKey": "data/work.json",
+    "fields": {
+      "company": "Company",
+      "position": "Position",
+      "location": "Location",
+      "dates": "Dates",
+      "description": "Description",
+      "highlights": "Highlights"
+    }
+  }
+}
