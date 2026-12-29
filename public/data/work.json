@@ -1,0 +1,29 @@
+[
+  {
+    "company": "WoodmenLife",
+    "position": "Systems Test Engineer Intern",
+    "location": "Omaha, NE",
+    "start date": "2026-06-01",
+    "end date": null,
+    "description": "Automate and maintain test coverage for an enterprise .NET application using Azure DevOps and ParaSoft SOAtest within an Agile team.",
+    "highlights": "Automated regression and API testing for a .NET phone directory application using ParaSoft SOAtest\n\nBuilt automated test results reporting into Azure DevOps Test Plans\n\nBuilt a scalable automated test suite with Azure DevOps YAML pipelines that runs on a schedule and grows with the application without breaking existing tests\n\nValidated endpoint calls, data validation, and search/filtering functionality across the application\n\nIdentified, documented, and helped resolve bug tickets while covering edge cases\n\nParticipated in Agile ceremonies including standups, sprint planning, and retrospectives"
+  },
+  {
+    "company": "Brookestone Village",
+    "position": "Dietary Aide",
+    "location": "Omaha, NE",
+    "start date": "2021-06-07",
+    "end date": "2026-08-09",
+    "description": "Provide meal service to residents in a senior living community while maintaining food safety and dietary standards.",
+    "highlights": "Served each meal to 35+ residents in accordance with established schedules and dietary procedures\n\nFollowed all food safety regulations while preparing and serving meals\n\nReported and documented resident changes in consumption or behavior to help maintain safe, individualized diets"
+  },
+  {
+    "company": "Infinity Precision Ag",
+    "position": "Job Shadow",
+    "location": null,
+    "start date": null,
+    "end date": null,
+    "description": "Shadowed the integration of software platforms with drone technology in an agricultural setting.",
+    "highlights": "Assisted in integrating software platforms with drone technology\n\nGained exposure to applications of computer science in agriculture\n\nLearned about sensor data collection and how new software solutions impact drone performance and precision"
+  }
+]
