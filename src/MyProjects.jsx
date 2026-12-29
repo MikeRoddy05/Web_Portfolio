@@ -1,11 +1,22 @@
-import projects from './data/project/projects.json';
 import ProjectCards from './ProjectCards';
+import { toBulletItems } from './toBulletItems';
 import './css/projects.css';
 import { useState, useEffect } from 'react';
 
 
 function MyProjects() {
+    const [projects, setProjects] = useState([]);
     const [selectedProject, setSelectedProject] = useState(null);
+
+    useEffect(() => {
+        fetch('/data/projects.json')
+            .then((response) => {
+                if (!response.ok) throw new Error(`Failed to load projects: ${response.status}`);
+                return response.json();
+            })
+            .then(setProjects)
+            .catch((error) => console.error(error));
+    }, []);
 
     // Lock background scroll while the modal is open
     useEffect(() => {
@@ -58,8 +69,8 @@ function MyProjects() {
                             <div className='modal-left'>
                                 <h2>{selectedProject.title}</h2>
                                 <ul className='project-details'>
-                                    {selectedProject.details.map((detail) => (
-                                        <li key={detail}>{detail}</li>
+                                    {toBulletItems(selectedProject.details).map((detail, index) => (
+                                        <li key={index}>{detail}</li>
                                     ))}
                                 </ul>
                             </div>
@@ -83,3 +94,4 @@ function MyProjects() {
 }
 
 export default MyProjects;
+

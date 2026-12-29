@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import './index.css';
 import AbMe from './AbMe';
 import MyProjects from './MyProjects';
@@ -11,6 +11,24 @@ function App() {
   const projectsRef = useRef(null);
   const workRef = useRef(null);
   const [isContactOpen, setIsContactOpen] = useState(false);
+  const [resume, setResume] = useState(null);
+
+  useEffect(() => {
+    fetch('/data/resume.json')
+      .then((response) => {
+        if (!response.ok) throw new Error('Failed to load resume: ' + response.status);
+        return response.json();
+      })
+      .then((data) => {
+        const record = Array.isArray(data) ? data[0] : data;
+        const resumeFile = record?.resume ?? record;
+        if (!resumeFile || typeof resumeFile.url !== 'string') {
+          throw new Error('Resume data did not include a file URL');
+        }
+        setResume(resumeFile);
+      })
+      .catch((error) => console.error(error));
+  }, []);
 
   const scrollTo = (ref) => {
     ref.current?.scrollIntoView({
@@ -38,7 +56,9 @@ function App() {
         <div className='nav-divider'></div>
 
         <div className='top-bar-actions'>
-          <a href="/Michael_Roddy_Resume.pdf" download="Michael_Roddy_Resume.pdf" className='link'>My Resume</a>
+          {resume && (
+            <a href={resume.url} download={resume.name || 'resume.pdf'} className='link'>My Resume</a>
+          )}
           <a href='#contact' onClick={(e) => {
             e.preventDefault();
             setIsContactOpen(true);
@@ -68,3 +88,5 @@ function App() {
 }
 
 export default App;
+
+
